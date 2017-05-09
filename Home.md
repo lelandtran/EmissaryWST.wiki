@@ -1,7 +1,7 @@
 ![Emissary](https://40.media.tumblr.com/85fc2f3596db975796d77740cecaef6f/tumblr_o440us5LHF1rqkbduo1_250.png)
 ---
 
-[Emissary](webstormtroopers.herokuapp.com) is a web application designed to streamline the check-in process for small businesses.  
+[Emissary](http://webstormtroopers.herokuapp.com) is a web application designed to streamline the check-in process for small businesses.  
 **This web application was developed and tested using Google Chrome.**
 
 ---
