@@ -20,7 +20,7 @@ Open the Git terminal.
 
 Navigate to the directory where you want the files saved.
 
-`git clone https://github.com/thiefjack/WebStormTroopers.git`
+`git clone https://github.com/aframr/EmissaryWST.git`
 
 4. Running the file
 ---
@@ -43,18 +43,17 @@ Note: Windows terminal will need administrator rights.
 
 ---
 
-#####Setting up MongoDB for Macs: (http://www.choskim.me/how-to-install-mongodb-on-apples-mac-os-x/)
+#####Setting up MongoDB for Macs:
 
 1. `sudo mkdir -p /data`  
 2. `sudo mkdir -p /data/db`  
 3. `sudo chown ‘username’ /data/db`
 
-Inside your mongo bin folder
+Run:  
+`mongod`  
+`mongo`
 
-`./mongod`  
-`./mongo`
-
-**Note**: `./mongod` and `./mongo` must be run in separate terminal windows.  Be sure to run `./mongod` first.
+**Note**: `mongod` and `mongo` must be run in separate terminal windows.  Be sure to run `mongod` first.
 
 #####For Mac Users, do the following:
 After you have MongoDB running on the background, you can start running the front-end.  
