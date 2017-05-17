@@ -20,7 +20,7 @@ Open the Git terminal.
 
 Navigate to the directory where you want the files saved.
 
-`git clone https://github.com/thiefjack/WebStormTroopers.git`
+`git clone https://github.com/lelandtran/EmissaryWST.git`
 
 4. Running the file
 ---
